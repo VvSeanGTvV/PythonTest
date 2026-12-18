@@ -1,0 +1,3 @@
+SIZE 5x5
+
+PLACE GILDER 0 0
